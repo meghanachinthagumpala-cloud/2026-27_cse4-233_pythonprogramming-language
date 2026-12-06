@@ -1,1 +1,25 @@
 
+# Parent class
+class Animal:
+    def sound(self):
+        print("Animals make different sounds")
+
+# Child class 1
+class Dog(Animal):
+    def sound(self):
+        print("Dog barks")
+
+# Child class 2
+class Cat(Animal):
+    def sound(self):
+        print("Cat meows")
+
+# Creating objects
+a1 = Dog()
+a2 = Cat()
+
+# Calling methods
+print("Polymorphism using Method Overriding:")
+a1.sound()
+a2.sound()
+
