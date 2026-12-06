@@ -1,1 +1,24 @@
 
+class Student:
+    # Attributes
+    name = "Meghana"
+    age = 18
+    course = "Python"
+
+    # Method
+    def display(self):
+        print("Student Name:", self.name)
+        print("Age:", self.age)
+        print("Course:", self.course)
+
+# Creating an object
+s1 = Student()
+
+# Accessing attributes
+print("Name:", s1.name)
+print("Age:", s1.age)
+print("Course:", s1.course)
+
+# Accessing method
+s1.display()
+
