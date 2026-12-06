@@ -1,1 +1,23 @@
 
+def add(a, b):
+    return a + b
+
+def subtract(a, b):
+    return a - b
+
+def multiply(a, b):
+    return a * b
+
+# Initializing the package
+print("MyPackage imported successfully")
+
+# Importing modules from package
+from MyPackage import addition
+from MyPackage import subtraction
+from MyPackage import multiplication
+
+# Calling functions
+print("Addition:", addition.add(10, 5))
+print("Subtraction:", subtraction.subtract(10, 5))
+print("Multiplication:", multiplication.multiply(10, 5))
+
