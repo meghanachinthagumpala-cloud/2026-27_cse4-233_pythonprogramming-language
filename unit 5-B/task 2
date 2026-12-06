@@ -1,1 +1,24 @@
 
+# Parent class 1
+class Father:
+    def father_property(self):
+        print("Father has a car")
+
+# Parent class 2
+class Mother:
+    def mother_property(self):
+        print("Mother has a house")
+
+# Child class
+class Child(Father, Mother):
+    def child_property(self):
+        print("Child has a bike")
+
+# Creating object
+c1 = Child()
+
+# Accessing methods
+c1.father_property()
+c1.mother_property()
+c1.child_property()
+
