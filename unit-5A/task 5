@@ -1,1 +1,27 @@
 
+class Student:
+    def __init__(self, name, age):
+        self.name = name
+        self.__age = age
+
+    # Getter method
+    def get_age(self):
+        return self.__age
+
+    # Setter method
+    def set_age(self, age):
+        self.__age = age
+
+# Creating object
+s1 = Student("Meghana", 18)
+
+# Accessing value using getter
+print("Student Name:", s1.name)
+print("Original Age:", s1.get_age())
+
+# Modifying value using setter
+s1.set_age(19)
+
+# Display updated value
+print("Updated Age:", s1.get_age())
+
