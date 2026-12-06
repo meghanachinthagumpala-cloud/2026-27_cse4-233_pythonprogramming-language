@@ -1,1 +1,66 @@
 
+class Library:
+    def __init__(self):
+        self.books = []
+
+    # Add a book
+    def add_book(self, book):
+        self.books.append(book)
+        print(book, "added successfully")
+
+    # Display books
+    def display_books(self):
+        print("\nAvailable Books:")
+        for book in self.books:
+            print(book)
+
+    # Issue a book
+    def issue_book(self, book):
+        if book in self.books:
+            self.books.remove(book)
+            print(book, "issued successfully")
+        else:
+            print("Book not available")
+
+    # Return a book
+    def return_book(self, book):
+        self.books.append(book)
+        print(book, "returned successfully")
+
+
+# Creating object
+lib = Library()
+
+# Menu-driven program
+while True:
+    print("\n--- Library Management System ---")
+    print("1. Add Book")
+    print("2. Display Books")
+    print("3. Issue Book")
+    print("4. Return Book")
+    print("5. Exit")
+
+    choice = int(input("Enter your choice: "))
+
+    if choice == 1:
+        book = input("Enter book name: ")
+        lib.add_book(book)
+
+    elif choice == 2:
+        lib.display_books()
+
+    elif choice == 3:
+        book = input("Enter book name to issue: ")
+        lib.issue_book(book)
+
+    elif choice == 4:
+        book = input("Enter book name to return: ")
+        lib.return_book(book)
+
+    elif choice == 5:
+        print("Thank you!")
+        break
+
+    else:
+        print("Invalid choice")
+
