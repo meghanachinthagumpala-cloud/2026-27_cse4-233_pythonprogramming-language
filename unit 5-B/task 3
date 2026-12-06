@@ -1,1 +1,22 @@
 
+# Parent class
+class Animal:
+    def sound(self):
+        print("Animal makes a sound")
+
+# Child class
+class Dog(Animal):
+    def sound(self):
+        print("Dog barks")
+
+# Creating objects
+a1 = Animal()
+d1 = Dog()
+
+# Calling methods
+print("Parent Class Method:")
+a1.sound()
+
+print("Child Class Method:")
+d1.sound()
+
