@@ -1,1 +1,20 @@
 
+# User-defined module
+
+def add(a, b):
+    return a + b
+
+def subtract(a, b):
+    return a - b
+
+def multiply(a, b):
+    return a * b
+
+# Importing user-defined module
+import mymodule
+
+# Calling module functions
+print("Addition:", mymodule.add(10, 5))
+print("Subtraction:", mymodule.subtract(10, 5))
+print("Multiplication:", mymodule.multiply(10, 5))
+
