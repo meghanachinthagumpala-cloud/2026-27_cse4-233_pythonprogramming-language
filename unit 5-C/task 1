@@ -1,1 +1,25 @@
 
+from abc import ABC, abstractmethod
+
+# Abstract class
+class Shape(ABC):
+
+    @abstractmethod
+    def area(self):
+        pass
+
+# Child class
+class Rectangle(Shape):
+    def __init__(self, length, breadth):
+        self.length = length
+        self.breadth = breadth
+
+    def area(self):
+        return self.length * self.breadth
+
+# Creating object
+r1 = Rectangle(10, 5)
+
+# Calling method
+print("Area of Rectangle:", r1.area())
+
