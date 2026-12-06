@@ -1,1 +1,25 @@
 
+class Student:
+    # Constructor
+    def __init__(self, name, age, course):
+        self.name = name
+        self.age = age
+        self.course = course
+
+    # Method to display details
+    def display(self):
+        print("Student Name:", self.name)
+        print("Age:", self.age)
+        print("Course:", self.course)
+
+# Creating objects
+s1 = Student("Meghana", 18, "Python")
+s2 = Student("Manu", 19, "Java")
+
+# Calling method
+print("Student 1 Details:")
+s1.display()
+
+print("\nStudent 2 Details:")
+s2.display()
+
